@@ -15,3 +15,4 @@ renv.lock
 
 # macOS
 .DS_Store
+_scratch/
