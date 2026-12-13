@@ -25,5 +25,5 @@
 | ![](Week_42/2026_42.png "week 42") | ![](Week_43/2026_43.png "week 43") | ![](Week_44/2026_44.png "week 44") | ![](Week_45/2026_45.png "week 45") |
 | [Week 46<br>Minnesota Turkey Fact Sheet (MDA) + USDA NASS 2023 turkeys raised](https://github.com/poncest/MakeoverMonday/tree/master/2026/Week_46) | [Week 47<br>What Does 'Likely' Actually Mean? (CAPphrase pairwise comparisons)](https://github.com/poncest/MakeoverMonday/tree/master/2026/Week_47) | [Week 48<br>Himalayan Mountaineering (1905-2019)](https://github.com/poncest/MakeoverMonday/tree/master/2026/Week_48) | [Week 49<br>Airline Delays and Cancellations During the U.S. Grounding](https://github.com/poncest/MakeoverMonday/tree/master/2026/Week_49) |
 | ![](Week_46/2026_46.png) | ![](Week_47/2026_47.png "week 47") | ![](Week_48/2026_48.png "week 48") | ![](Week_49/2026_49.png "week 49") |
-|  |  |  |  |
-|  |  |  |  |
+| [Week 50<br>New Year's Resolutions](https://github.com/poncest/MakeoverMonday/tree/master/2026/Week_50) |  |  |  |
+| ![](Week_50/2026_50.png "week 50") |  |  |  |
