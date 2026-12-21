@@ -77,6 +77,12 @@ shares <- dg |>
   mutate(once_pct = 100 * once / sum(once), song_pct = 100 * song / sum(song))
 print(shares)
 # Services 65.8 -> 45.2; Bird gifts 31.1 -> 48.9; Gold rings 3.1 -> 5.9
+# share vs dollars (Key takeaways bullet 2): services' dollars grow, their share falls
+svc <- filter(shares, group == "Services")
+cat(sprintf("services: %s one set -> %s every verse (x%.1f); total x%.1f\n",
+            dollar(svc$once, accuracy = 1), dollar(svc$song, accuracy = 1),
+            svc$song / svc$once, sum(shares$song) / sum(shares$once)))
+# expected: $34,876 -> $101,157 (x2.9); total x4.2
 cat("leader margin, every verse: birds - services =",
     round(diff(rev(shares$song_pct[shares$group %in% c("Services", "Bird gifts")])), 1), "pp\n")
 # 3.7 pp: birds may be named the largest group; "mostly birds" is FALSE (48.9 < 50)
