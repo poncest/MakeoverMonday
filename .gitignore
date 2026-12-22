@@ -16,3 +16,9 @@ renv.lock
 # macOS
 .DS_Store
 _scratch/
+
+# Third-party data kept out of Git: see DATA.md
+/data/2026/New_Year_Resolutions.csv
+/data/2026/himalayan_members.csv
+/data/2026/himalayan_expeditions.csv
+/data/2026/himalayan_peaks.csv
