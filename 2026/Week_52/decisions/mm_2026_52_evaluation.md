@@ -24,7 +24,7 @@ A and B merge into one finding on two scales.
 | When | What |
 |---|---|
 | After the series was collected | A was not in the Phase 0 candidate list; added here, judged on the same criteria |
-| Step 3 | Series verified on the Mac against the live OWID file (Steven, Dec 28); status private-only, check 5 open |
+| Step 3 | Series verified on the Mac against the live OWID file (Steven, Dec 28) |
 | Step 3 | "Six days" replaced by "about a week": 6.3 days now, 7.9 at 11,500 cases, 4.4-8.3 across single years 1953-62 |
 
 ## Sweep rejections (Step 3)

@@ -14,4 +14,3 @@ The annual series 1950-2017 had not been collected.
 | G6 rate | Census resident population, same vintage family; 2026 estimate named | Counts only |
 
 Matching: by calendar year only. Stopping rule: G1 or G3 fails -> Candidate 1 closes, Candidate 2 leads.
-Publication: check 5 (employment obligations) open, Steven's call; private work only until then.
